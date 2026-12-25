@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "autodripstone",
+  "version": "${version}",
+  "name": "Auto Dripstone",
+  "description": "Otwiera klape z dripstone, gdy gracz stoi pod spodem.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.autodripstone.AutoDripstoneClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.4", "java": ">=21", "fabric-api": "*" }
+}
